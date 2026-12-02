@@ -1,0 +1,8 @@
+# 相机接入与调试所需的最小依赖
+opencv-python>=4.9
+numpy>=1.24,<2.0
+
+# 业务侧（OCR 型号识别 / 串口声光报警）
+# paddleocr>=2.8
+# paddlepaddle>=2.6
+# pyserial>=3.5
